@@ -1,0 +1,12 @@
+# NEVER commit raw client data
+data/raw/
+data/private/
+*.xlsx
+*.xls
+*.csv
+!data/sample_*.csv
+*.pbix
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
